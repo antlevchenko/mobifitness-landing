@@ -160,7 +160,7 @@
                 <img src="./img/earth.png" class="w-[256px] h-[206px] xl:w-[500px] xl:h-auto">
 
                 <div
-                    class="absolute bottom-50 right-10 flex justify-center items-center w-[111px] h-[48px] rounded-xl bg-[linear-gradient(90deg,rgba(255,255,255,1)_5%,rgba(251,215,72,1)_100%)] md:right-60 lg:right-80 xl:right-1 xl:top-5 xl:w-[170px] xl:h-[70px]">
+                    class="absolute bottom-50 right-10 flex justify-center items-center w-[111px] h-[48px] rounded-xl bg-[linear-gradient(90deg,rgba(255,255,255,1)_5%,rgba(251,215,72,1)_100%)] max-md:bottom-35 max-md:right-15 md:right-60 lg:right-80 xl:right-1 xl:top-5 xl:w-[170px] xl:h-[70px]">
                     <p class="font-bold text-xl xl:text-4xl">
                         России
                     </p>
@@ -231,7 +231,7 @@
                     </div>
 
                     <div
-                        class="absolute bottom-10 bg-white rounded-xl w-[173px] h-[88px] leading-tight xl:bottom-32 xl:w-[380px] xl:h-[100px]">
+                        class="absolute bottom-10 bg-white rounded-xl w-[173px] h-[88px] leading-tight xl:bottom-32 xl:w-[380px] xl:h-[100px] max-md:z-10">
                         <p class="font-medium text-base text-center md:text-2xl xl:text-[26px]">
                             Каждый выпуск посвящен отдельному бизнес-процессу
                         </p>
@@ -244,10 +244,10 @@
                         class="absolute top-5 right-5 md:right-40 md:top-15 xl:right-0 xl:top-10 xl:w-[120px]">
 
                     <img src="./img/speaker.png"
-                        class="absolute bottom-5 right-5 md:right-40 xl:right-0 xl:bottom-10 xl:w-[140px]">
+                        class="absolute bottom-2 right-2 w-[54px] md:bottom-5 md:right-40 md:w-auto xl:right-0 xl:bottom-10 xl:w-[140px]">
 
                     <img src="./img/like.png"
-                        class="absolute bottom-10 left-5 md:left-40 xl:left-20 xl:bottom-0 xl:w-[90px]">
+                        class="absolute bottom-2 left-2 w-[48px] md:bottom-10 md:left-40 md:w-auto xl:left-20 xl:bottom-0 xl:w-[90px]">
 
                 </div>
 
@@ -255,10 +255,17 @@
         </section>
 
         <section>
-            <div class="grid justify-items-center isolate py-12 md:py-20">
+            <div class="grid justify-items-center isolate py-12 md:py-20 max-md:relative max-md:w-[calc(100%_-_24px)] max-md:max-w-[400px] max-md:mx-auto max-md:grid-cols-[minmax(0,1fr)]">
 
                 <svg viewBox="0 0 345 695" fill="none" xmlns="http://www.w3.org/2000/svg"
-                    class="col-start-1 row-start-1 block xl:hidden w-[400px] md:w-[600px] h-auto">
+                    class="col-start-1 row-start-1 block xl:hidden w-[400px] md:w-[600px] h-auto max-md:hidden">
+                    <path
+                        d="M0.0148866 36.0134C-0.55891 16.205 15.4122 -0.128575 35.2285 0.00066182L309.771 1.79116C329.561 1.92022 345.308 18.4182 344.515 38.1924L319.972 650.39C319.244 668.564 304.716 683.151 286.545 683.953L54.6268 694.196C35.108 695.058 18.6629 679.773 18.0972 660.244L0.0148866 36.0134Z"
+                        fill="#2E353D" />
+                </svg>
+
+                <svg viewBox="0 0 345 695" preserveAspectRatio="none" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    class="hidden max-md:block max-md:absolute max-md:left-0 max-md:top-12 max-md:w-full max-md:h-[calc(100%_-_6rem)] max-md:pointer-events-none">
                     <path
                         d="M0.0148866 36.0134C-0.55891 16.205 15.4122 -0.128575 35.2285 0.00066182L309.771 1.79116C329.561 1.92022 345.308 18.4182 344.515 38.1924L319.972 650.39C319.244 668.564 304.716 683.151 286.545 683.953L54.6268 694.196C35.108 695.058 18.6629 679.773 18.0972 660.244L0.0148866 36.0134Z"
                         fill="#2E353D" />
@@ -272,7 +279,7 @@
                 </svg>
 
                 <div
-                    class="col-start-1 row-start-1 z-10 flex flex-col items-center w-[345px] md:w-[560px] xl:w-[1000px] h-full px-8 pt-12 md:px-10 md:pt-60 xl:px-20 xl:pt-20">
+                    class="col-start-1 row-start-1 z-10 flex flex-col items-center w-[345px] md:w-[560px] xl:w-[1000px] h-full px-8 pt-12 md:px-10 md:pt-60 xl:px-20 xl:pt-20 max-md:w-full max-md:h-auto max-md:px-9 max-md:pb-12">
 
                     <h3 class="text-white text-xl md:text-4xl xl:text-5xl font-bold text-center">
                         Что будет включать<br class="hidden md:block">
@@ -320,7 +327,7 @@
 
                     </div>
 
-                    <button type="button" class="btn text-lg md:text-xl xl:text-2xl mt-10 xl:mt-14">
+                    <button type="button" class="btn text-lg md:text-xl xl:text-2xl mt-10 xl:mt-14 max-md:max-w-full max-md:text-base">
                         Подписаться на рассылку
                     </button>
 
@@ -344,16 +351,16 @@
 
 
                 <div
-                    class="grid justify-items-center items-center w-[360px] h-[158px] md:w-[640px] md:mt-15 xl:w-[1456px] xl:h-[360px] xl:mt-10">
+                    class="grid justify-items-center items-center w-[360px] h-[158px] md:w-[640px] md:mt-15 xl:w-[1456px] xl:h-auto xl:min-h-[650px] xl:mt-10 max-md:w-full max-md:max-w-[360px] max-md:grid-cols-[minmax(0,1fr)]">
 
-                    <svg class="col-start-1 row-start-1 z-3 w-[334px] md:w-[600px] xl:w-[1400px] h-auto"
+                    <svg class="col-start-1 row-start-1 z-3 w-[334px] md:w-[600px] xl:w-[1400px] h-auto max-md:w-[calc(100%_-_36px)]"
                         viewBox="0 0 334 154" fill="none" xmlns="http://w3.org">
                         <path
                             d="M333.097 10.9743C333.675 5.06653 329.01 -0.0415481 323.074 0.000175491L9.93023 2.2013C4.12262 2.24212 -0.42878 7.20506 0.0320365 12.9945L10.5165 144.716C10.9303 149.914 15.2698 153.922 20.485 153.922H310.033C315.179 153.922 319.484 150.017 319.986 144.896L333.097 10.9743Z"
                             fill="#15B68E" />
                     </svg>
 
-                    <svg class="col-start-1 row-start-1 z-4 w-[360px] md:w-[640px] xl:w-[1456px] h-auto overflow-visible"
+                    <svg class="col-start-1 row-start-1 z-4 w-[360px] md:w-[640px] xl:w-[1456px] h-auto overflow-visible max-md:w-[calc(100%_-_16px)]"
                         viewBox="0 0 360 158" fill="none" xmlns="http://w3.org">
                         <path
                             d="M-7.12077 11.7961C-7.60096 5.78082 -2.68433 0.713785 3.34268 1.01258L356.677 18.5296C362.534 18.82 366.885 24.0644 366.089 29.8742L349.931 147.854C349.233 152.952 344.781 156.688 339.639 156.49L12.2719 143.875C7.20891 143.679 3.09191 139.728 2.68872 134.678L-7.12077 11.7961Z"
@@ -361,7 +368,7 @@
                     </svg>
 
                     <div
-                        class="col-start-1 row-start-1 z-5 w-full h-full pt-4 pb-2 px-6 flex flex-col justify-center items-center text-center text-white xl:px-20">
+                        class="col-start-1 row-start-1 z-5 w-full h-full pt-4 pb-2 px-6 flex flex-col justify-center items-center text-center text-white xl:px-20 max-md:px-5">
 
                         <h3 class="text-[16px] font-bold mb-3 md:text-4xl xl:text-[42px]">
                             Мы автоматизировали более:
@@ -375,7 +382,7 @@
                                 </span>
 
                                 <span
-                                    class="text-black text-lg font-medium whitespace-nowrap md:text-2xl xl:text-[40px]">
+                                    class="text-black text-lg font-medium whitespace-nowrap md:text-2xl xl:text-[40px] max-md:text-sm">
                                     студий и клубов
                                 </span>
                             </div>
@@ -385,7 +392,7 @@
                                     200
                                 </span>
 
-                                <span class="text-black text-lg font-medium md:text-2xl xl:text-[40px]">
+                                <span class="text-black text-lg font-medium md:text-2xl xl:text-[40px] max-md:text-sm">
                                     городах
                                 </span>
                             </div>
